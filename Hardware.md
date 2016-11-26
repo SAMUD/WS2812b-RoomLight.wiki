@@ -16,5 +16,5 @@
 * Out to the other Arduino: Pin2, Pin3, Pin 5-9
 
 ### Arduino Mega 2560
-*In from other Arduino: Pin 36, Pin 34, Pin 22-30 (each second one)
-*Out to the LEDs: Pin 51
+* In from other Arduino: Pin 36, Pin 34, Pin 22-30 (each second one)
+* Out to the LEDs: Pin 51
